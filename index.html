@@ -1,55 +1,481 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102a56">
-<title>Kaveen Pramuditha | Connect</title>
-<style>
-:root{color-scheme:light;--navy:#102a56;--blue:#2563eb;--ink:#17243b;--muted:#64748b}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:32px 18px;background:linear-gradient(145deg,#eef4ff,#f8fbff 55%,#e7efff);font-family:Arial,Helvetica,sans-serif;color:var(--ink);display:flex;justify-content:center;align-items:center}
-main{width:min(100%,460px);background:#fff;border:1px solid #dbe6f7;border-radius:24px;padding:30px 24px;box-shadow:0 18px 55px rgba(16,42,86,.12)}
-.avatar{width:76px;height:76px;border-radius:50%;margin:0 auto 16px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:25px;font-weight:700;letter-spacing:1px}
-h1{text-align:center;font-size:25px;margin:0;color:var(--navy)}
-.sub{text-align:center;color:var(--muted);margin:8px 0 25px;font-size:14px}
-.links{display:grid;gap:12px}
-a.link{display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;padding:16px 17px;border:1px solid #dbe6f7;border-radius:14px;color:var(--navy);background:#fff;transition:.15s}
-a.link:hover,a.link:focus{background:#eff6ff;border-color:#93b4f5;outline:none}
-.label{font-weight:700;font-size:16px}
-.desc{display:block;color:var(--muted);font-size:12px;margin-top:4px}
-.arrow{font-size:20px;color:var(--blue)}
-footer{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAVEEN PRAMUDITHA| Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <div class="avatar" aria-hidden="true">KP</div>
-  <h1>Kaveen Pramuditha</h1>
-  <p class="sub">Connect with me</p>
-  <nav class="links" aria-label="Profile and contact links">
-    <a class="link" href="https://www.linkedin.com/in/kaveen-pramuditha-671b19267/" target="_blank" rel="noopener noreferrer">
-      <span><span class="label">LinkedIn</span><span class="desc">Professional profile and experience</span></span>
-      <span class="arrow" aria-hidden="true">↗</span>
-    </a>
-    <a class="link" href="https://github.com/KAVEENPRAMUDITHA" target="_blank" rel="noopener noreferrer">
-      <span><span class="label">GitHub</span><span class="desc">Projects and code</span></span>
-      <span class="arrow" aria-hidden="true">↗</span>
-    </a>
-    <a class="link" href="https://kaveenpramuditha.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
-      <span><span class="label">Portfolio</span><span class="desc">My work and projects</span></span>
-      <span class="arrow" aria-hidden="true">↗</span>
-    </a>
-    <a class="link" href="https://medium.com/@pramudithakaveen51" target="_blank" rel="noopener noreferrer">
-      <span><span class="label">Medium</span><span class="desc">Articles and writing</span></span>
-      <span class="arrow" aria-hidden="true">↗</span>
-    </a>
-    <a class="link" href="tel:+94704850452" target="_blank" rel="noopener noreferrer">
-      <span><span class="label">Call me</span><span class="desc">+94 70 485 0452</span></span>
-      <span class="arrow" aria-hidden="true">↗</span>
-    </a>
-  </nav>
-  <footer>Scan once to access all my profiles and contact details.</footer>
-</main>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">&lt;KAVEEN /&gt;</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#porfoilo">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact-me">Contact</a></li>
+                </ul>
+                <a href="Mycv.pdf" target="_blank" class="btn btn-primary-custom ms-lg-3 d-none d-lg-block">
+                    Download CV
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div id="particles-js"></div>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 text-start">
+                    <h5 class="text-white-50 mb-1">Welcome to my world</h5>
+                    <h1 class="display-4">Hi, I'm <span style="color: var(--primary-color);">Kaveen</span></h1>
+                    <h3 class="h4 mb-3">I'm a <span class="typed"></span></h3>
+                    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"></script>
+                    <script>
+                        new Typed(".typed", {
+                            strings: [ "Web/Software Developer", "AI/ML Enthusiast", "Problem Solver", "Tech Innovator"],
+                            typeSpeed: 80,
+                            backSpeed: 40,
+                            loop: true,
+                            loopCount: Infinity,
+                            backDelay: 1000
+                        });
+                    </script>
+                    <p class="lead text-white-50 mb-4" style="font-size: 1rem;">
+                        Passionate undergraduate student from Sri Lanka, building modern web and software solutions.
+                    </p>
+
+                    <div class="social-icons mb-4">
+                        <a href="https://www.linkedin.com/in/kaveen-pramuditha-671b19267" target="_blank" class="social-icon">
+                            <img src="images/linkedin.png" alt="LinkedIn" width="28">
+                        </a>
+                        <a href="https://github.com/KAVEENPRAMUDITHA" target="_blank" class="social-icon">
+                            <img src="images/logo/github.png" alt="GitHub" width="28">
+                        </a>
+                        <a href="https://www.instagram.com/kaveen_pramuditha/" target="_blank" class="social-icon">
+                            <img src="images/logo/instagram.png" alt="Instagram" width="28">
+                        </a>
+                    </div>
+
+                    <div class="buttons">
+                        <a href="Mycv.pdf" target="_blank" class="btn btn-primary-custom" download>Download CV</a>
+                        <a href="#contact-me" class="btn btn-outline-custom">Contact Me</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <div class="profile-image">
+                        <img src="images/profile/profile-pic.png" alt="Profile">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-lg-5">
+                    <div class="glass-card p-2 text-center">
+                        <img src="images/profile/profile-pic (2).png" class="img-fluid rounded" alt="Profile Photo">
+                    </div> 
+                </div>
+                <div class="col-lg-7">
+                    <div class="glass-card p-3">
+                        <h4 class="mb-2">I'm Kaveen Pramuditha</h4>
+                        <p class="text-white-50 small mb-2">
+                            I'm a dedicated undergraduate student pursuing a BSc (Hons) in Information Technology at Horizon Campus. With a passion for technology and innovation, I specialize in web development and software engineering.
+                        </p>
+                        <p class="text-white-50 small mb-0">
+                            Beyond coding, I enjoy exploring new technologies, contributing to open-source projects, and collaborating with like-minded individuals.
+                        </p>
+                    </div>
+
+                    <div class="skills-section mt-4">
+                        <h4 class="mb-3 fw-bold" style="color: var(--title-color);">My Technical Arsenal</h4>
+                        <div class="row g-3"> 
+                            <div class="col-md-6">
+                                <div class="skill-card">
+                                    <div class="skill-category-title"><i class="bi bi-code-slash"></i> Languages</div>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"  alt="python" > Python</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"  alt="java" > Java</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"  alt="c" > C</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"  alt="javascript" > JS</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="skill-card">
+                                    <div class="skill-category-title"><i class="bi bi-cpu"></i> AI & ML</div>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"  alt="tensorFlow" > TensorFlow</div>
+                                        <div class="skill-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg"  alt="keras" > Keras</div>
+                                        <div class="skill-item"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn"> Scikit</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas"> Pandas</div>
+                                    </div>
+                                </div>
+                            </div>
+                                
+                            <div class="col-md-6">
+                                <div class="skill-card">
+                                    <div class="skill-category-title"><i class="bi bi-globe"></i> Web Dev</div>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react"> React</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Nodejs"> Node</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="expressjs"> Express</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"> HTML5</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="skill-card">
+                                    <div class="skill-category-title"><i class="bi bi-database"></i> DataBases & Tools</div>
+                                    <div class="d-flex flex-wrap gap-2">
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="mongoDB"> Mongo</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"> MySQL</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"> Git</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="firebase" > Firebase</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="jira"> Jira</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Android studio"> Android Dev</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma"> Figma</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Vscode"> VS Code</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="android studio"> Android Studio</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg"alt="Anaconda"> Anaconda</div>
+                                        <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="jupyter"> Jupyter</div>
+                                        <div class="skill-item"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman"> Postman</div>
+
+                </div>
+                </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="porfoilo">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card portfolio-item">
+                        <div class="portfolio-img-wrapper">
+                            <img src="images/portfolio.JPG" alt="Portfolio Website">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>My Portfolio</h3>
+                            <p>Modern personal website with glassmorphism design.</p>
+                            <a href="https://github.com/KAVEENPRAMUDITHA/portfolio.git" target="_blank" class="btn btn-sm btn-outline-custom w-100">
+                                <i class="bi bi-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card portfolio-item">
+                        <div class="portfolio-img-wrapper">
+                            <img src="images\housepredict.png" alt="House Predict">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>House Price Predict</h3>
+                            <p>ML project using Boston Housing dataset.</p>
+                            <a href="https://github.com/KAVEENPRAMUDITHA/House-price-prediction-" target="_blank" class="btn btn-sm btn-outline-custom w-100">
+                                <i class="bi bi-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card portfolio-item">
+                        <div class="portfolio-img-wrapper">
+                            <img src="images/carrent.JPG" alt="Car Rental">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Car Manager</h3>
+                            <p>Car rental management system (Java/MySQL).</p>
+                            <a href="https://github.com/KAVEENPRAMUDITHA/KAVEENPRAMUDITHA-ITBIN-2211-0263.git" target="_blank" class="btn btn-sm btn-outline-custom w-100">
+                                <i class="bi bi-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card portfolio-item">
+                        <div class="portfolio-img-wrapper">
+                            <img src="images/restaurant.png" alt="Restaurant">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Restaurant System</h3>
+                            <p>Online food ordering system (PHP/MySQL).</p>
+                            <a href="https://github.com/KAVEENPRAMUDITHA/Restaurant" target="_blank" class="btn btn-sm btn-outline-custom w-100">
+                                <i class="bi bi-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card portfolio-item">
+                        <div class="portfolio-img-wrapper">
+                            <img src="images\backpacker.png" alt="Restaurant">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Backpacker.LK</h3>
+                            <p>Mobile platform for booking/selling adventures, events, and unique local experiences.</p>
+                            <a href="https://github.com/KAVEENPRAMUDITHA/BackPackerLK.git" target="_blank" class="btn btn-sm btn-outline-custom w-100">
+                                <i class="bi bi-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="glass-card portfolio-item">
+                        <div class="portfolio-img-wrapper">
+                            <img src="images/billing.JPG" alt="Billing">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Billing System</h3>
+                            <p>Simple billing and invoice generation system.</p>
+                            <a href="https://github.com/KAVEENPRAMUDITHA/Mini_Billing_System.git" target="_blank" class="btn btn-sm btn-outline-custom w-100">
+                                <i class="bi bi-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="details-section">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-lg-6">
+                    
+                    <div class="glass-card mb-3">
+                        <h4 class="mb-3"><i class="bi bi-mortarboard-fill text-primary"></i> Education</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h5>Horizon Campus <span class="text-bg-info ms-2">2022-Present</span></h5>
+                                <p>BSc (Hons) in Information Technology.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h5>Vidyaloka College<span class="text-bg-info ms-2">2017-2020</span></h5>
+                                <p>Advanced Level in Physical Science.</p>
+                            </div>
+                              <div class="timeline-item">
+                                <h5>Upananda College <span class="text-bg-info ms-2">2006-2017</span></h5>
+                                <p>Ordinary Level - 5A, 3B, 1C passes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card">
+                        <h4 class="mb-3"><i class="bi bi-person-lines-fill text-primary"></i> Soft Skills</h4>
+                        <div class="d-flex flex-wrap gap-2">
+                            <div class="skill-item">
+                                <i class="bi bi-people-fill text-secondary"></i> Teamwork
+                            </div>
+                            <div class="skill-item">
+                                <i class="bi bi-lightbulb-fill text-secondary"></i> Problem Solving
+                            </div>
+                            <div class="skill-item">
+                                <i class="bi bi-chat-dots-fill text-secondary"></i> Communication
+                            </div>
+                            <div class="skill-item">
+                                <i class="bi bi-clock-fill text-secondary"></i> Time Management
+                            </div>
+                            <div class="skill-item">
+                                <i class="bi bi-flag-fill text-secondary"></i> Leadership
+                            </div>
+                            <div class="skill-item">
+                                <i class="bi bi-arrow-repeat text-secondary"></i> Adaptability
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="col-lg-6">
+                    
+                    <div class="glass-card mb-3">
+                        <h4 class="mb-3"><i class="bi bi-award-fill text-primary"></i> Certifications</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h5>Web Design for Beginners</h5>
+                                <p class="text-muted">University of Moratuwa</p>
+                            </div>
+                             <div class="timeline-item">
+                                <h5>Machine Learning Using Python</h5>
+                                <p class="text-muted">Simplilearn</p>
+                            </div>
+                            </div>
+                            <div class="timeline-item">
+                                <h5> Intro to Deep Learning</h5>
+                                <p class="text-muted">Kaggle</p>
+                            </div>
+                            <div class="timeline-item">
+                                <h5> Intro to Pandas</h5>
+                                <p class="text-muted">Kaggle</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-card">
+                        <h4 class="mb-3"><i class="bi bi-heart-fill text-primary"></i> Volunteering</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <h5>Director (Betterment of Leo)</h5>
+                                <p>Leo Club of Horizon (2024-2025)</p>
+                            </div>
+                             <div class="timeline-item">
+                                <h5>Vice President</h5>
+                                <p>Community of Cyber Security in Horizon (2024-2025)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="row g-3 text-center">
+                <div class="col-md-4">
+                    <div class="glass-card">
+                        <img src="images/logo/coding.png" width="50" class="mb-2 mx-auto" alt="web design" style="filter: invert(1);">
+                        <h5>Web Design</h5>
+                        <p class="text-white-50 small">Modern, responsive websites.</p>
+                        <a href="#contact-me" class="btn btn-sm btn-outline-custom mt-2">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card">
+                        <img src="images/logo/ux-design.png" width="50" class="mb-2 mx-auto" alt="UI/Ux" style="filter: invert(1);">
+                        <h5>UI/UX Design</h5>
+                        <p class="text-white-50 small">Intuitive user experiences.</p>
+                        <a href="#contact-me" class="btn btn-sm btn-outline-custom mt-2">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card">
+                        <img src="images/logo/developer.png" width="50" class="mb-2 mx-auto" alt="software development" style="filter: invert(1);">
+                        <h5>Software Dev</h5>
+                        <p class="text-white-50 small">Robust software solutions.</p>
+                        <a href="#contact-me" class="btn btn-sm btn-outline-custom mt-2">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-me">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="row g-3">
+                <div class="col-lg-5">
+                    <div class="glass-card h-100">
+                        <div class="info-item">
+                            <img src="images/logo/location.png" alt="Location">
+                            <div>
+                                <h5>Address</h5>
+                                <p class="mb-0 text-white-50">Galle, Sri Lanka</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <img src="images/logo/whatsapp.png" alt="WhatsApp">
+                            <div>
+                                <h5>WhatsApp</h5>
+                                <p class="mb-0 text-white-50">070-4850452</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <img src="images/logo/email.png" alt="Email">
+                            <div>
+                                <h5>Email</h5>
+                                <p class="mb-0 text-white-50">pramudithakaveen51@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="glass-card">
+                        <h4 class="mb-3">Send Message</h4>
+                        <form name="submit-to-google-sheet" action="https://api.web3forms.com/submit" method="POST" id="form1">
+                            <input type="hidden" name="access_key" value="37a6503c-7d35-44c0-a062-a2a64ea96fdc">
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control contact-input" name="FirstName" placeholder="First Name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control contact-input" name="LastName" placeholder="Last Name" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control contact-input" name="Email" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control contact-input" rows="4" name="Message" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button id="scrollToTopBtn" title="Go to top" class="p-2 rounded-circle text-white" style="position: fixed; bottom: 30px; right: 30px; z-index: 99;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="particles.js"></script>
+    <script src="app.js"></script>
+    <script src="main.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+        window.addEventListener("scroll", () => {
+            if (document.documentElement.scrollTop > 200) {
+                scrollToTopBtn.style.display = "block"; 
+            } else {
+                scrollToTopBtn.style.display = "none"; 
+            }
+        });
+        scrollToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
 </body>
 </html>
